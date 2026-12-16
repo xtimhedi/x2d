@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Xenon2D.TestApplication/Xenon2D.TestApplication.csproj" />
+  <Project Path="Xenon2D/Xenon2D.csproj" />
+</Solution>

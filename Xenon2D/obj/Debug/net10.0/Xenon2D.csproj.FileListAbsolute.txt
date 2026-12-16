@@ -1,0 +1,13 @@
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\obj\Debug\net10.0\Xenon2D.csproj.AssemblyReference.cache
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\obj\Debug\net10.0\Xenon2D.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\obj\Debug\net10.0\Xenon2D.AssemblyInfoInputs.cache
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\obj\Debug\net10.0\Xenon2D.AssemblyInfo.cs
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\obj\Debug\net10.0\Xenon2D.csproj.CoreCompileInputs.cache
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\bin\Debug\net10.0\Xenon2D.deps.json
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\bin\Debug\net10.0\Xenon2D.dll
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\bin\Debug\net10.0\Xenon2D.pdb
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\obj\Debug\net10.0\Xenon2D.dll
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\obj\Debug\net10.0\refint\Xenon2D.dll
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\obj\Debug\net10.0\Xenon2D.pdb
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\obj\Debug\net10.0\ref\Xenon2D.dll
+C:\Users\xmcwht\source\repos\Xenon2D\Xenon2D\obj\Debug\net10.0\Xenon2D.csproj.Up2Date

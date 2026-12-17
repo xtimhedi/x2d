@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Xenon2D.TestApplication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43bc2e1f8c491a5821f7c0ac8338d27880b9b91c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Xenon2D.TestApplication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Xenon2D.TestApplication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

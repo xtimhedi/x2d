@@ -10,11 +10,15 @@ namespace Xenon2D.Engine
 {
     public unsafe class EngineInstance
     {
-        public static ServerManager pServerManager = new();
-        public static Window pMainWindow = new("Xenon", 800, 600);
+        public ServerManager pServerManager = new();
+        public AuxWindowManager pAuxWindowManager = new();
+        public Window pMainWindow = new("Xenon", 800, 600);
+        public void InitServers()
+        {
+            pServerManager.AddServer(new RenderingServer(pMainWindow));
+        }
         public void RunEngine()
         {
-            pServerManager.AddServer(new RenderingServer());
             pMainWindow.thisRunning = true;
             while (pMainWindow.thisRunning)
             {
@@ -24,6 +28,7 @@ namespace Xenon2D.Engine
 
                 }
                 pServerManager.TickAllServers();
+                pAuxWindowManager.TickAllWindows();
             }
             pServerManager.CloseAllServers();
         }

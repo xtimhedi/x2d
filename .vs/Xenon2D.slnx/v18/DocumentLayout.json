@@ -3,36 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\engine\\engineinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\engine\\engineinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DFA9938A-6732-FFCB-782A-29B802757CBD}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d.testapplication\\boot.lua||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{DFA9938A-6732-FFCB-782A-29B802757CBD}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|solutionrelative:xenon2d.testapplication\\boot.lua||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FDDB1541-8BB0-43C6-9FAC-302C1CC5D397}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d.testapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FDDB1541-8BB0-43C6-9FAC-302C1CC5D397}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|solutionrelative:xenon2d.testapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DFA9938A-6732-FFCB-782A-29B802757CBD}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d.testapplication\\xenon2d.testapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DFA9938A-6732-FFCB-782A-29B802757CBD}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|solutionrelative:xenon2d.testapplication\\xenon2d.testapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\servers\\renderingserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\servers\\renderingserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DFA9938A-6732-FFCB-782A-29B802757CBD}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d.testapplication\\gameserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFA9938A-6732-FFCB-782A-29B802757CBD}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|solutionrelative:xenon2d.testapplication\\gameserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\windowing\\window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\windowing\\window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DFA9938A-6732-FFCB-782A-29B802757CBD}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d.testapplication\\auxwindowserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFA9938A-6732-FFCB-782A-29B802757CBD}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|solutionrelative:xenon2d.testapplication\\auxwindowserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FDDB1541-8BB0-43C6-9FAC-302C1CC5D397}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d.testapplication\\xenon2d.testapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{FDDB1541-8BB0-43C6-9FAC-302C1CC5D397}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|solutionrelative:xenon2d.testapplication\\xenon2d.testapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{DFA9938A-6732-FFCB-782A-29B802757CBD}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d.testapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFA9938A-6732-FFCB-782A-29B802757CBD}|Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj|solutionrelative:xenon2d.testapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\xenon2d.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\xenon2d.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\engine\\engineinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\engine\\engineinstance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\engine\\server\\servermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\engine\\server\\servermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\windowing\\auxwindowmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\windowing\\auxwindowmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\engine\\server\\backendserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DBA1CF0E-A602-4DC0-9018-78AF1A8AF4B9}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\engine\\server\\backendserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\windowing\\auxwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\windowing\\auxwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\windowing\\window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\windowing\\window.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\servers\\renderingserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\servers\\renderingserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\engine\\server\\servermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\engine\\server\\servermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\engine\\server\\backendserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\engine\\server\\backendserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|c:\\users\\xmcwht\\source\\repos\\xenon2d\\xenon2d\\xenon2d.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{521435FD-0EDA-F2E5-9CA9-A291E5E6B3C0}|Xenon2D\\Xenon2D.csproj|solutionrelative:xenon2d\\xenon2d.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -52,7 +72,7 @@
         },
         {
           "DockedWidth": 155,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -71,25 +91,116 @@
               "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "boot.lua",
+              "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\boot.lua",
+              "RelativeDocumentMoniker": "Xenon2D.TestApplication\\boot.lua",
+              "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\boot.lua",
+              "RelativeToolTip": "Xenon2D.TestApplication\\boot.lua",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-17T21:23:12.298Z",
+              "EditorCaption": ""
+            },
+            {
               "$type": "Bookmark",
               "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "Window.cs",
               "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Windowing\\Window.cs",
               "RelativeDocumentMoniker": "Xenon2D\\Windowing\\Window.cs",
               "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Windowing\\Window.cs",
               "RelativeToolTip": "Xenon2D\\Windowing\\Window.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T21:09:28.832Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\Program.cs",
+              "RelativeDocumentMoniker": "Xenon2D.TestApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\Program.cs",
+              "RelativeToolTip": "Xenon2D.TestApplication\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:52:02.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EngineInstance.cs",
+              "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Engine\\EngineInstance.cs",
+              "RelativeDocumentMoniker": "Xenon2D\\Engine\\EngineInstance.cs",
+              "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Engine\\EngineInstance.cs",
+              "RelativeToolTip": "Xenon2D\\Engine\\EngineInstance.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T20:52:37.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameServer.cs",
+              "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\GameServer.cs",
+              "RelativeDocumentMoniker": "Xenon2D.TestApplication\\GameServer.cs",
+              "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\GameServer.cs",
+              "RelativeToolTip": "Xenon2D.TestApplication\\GameServer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:49:57.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuxWindowServer.cs",
+              "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\AuxWindowServer.cs",
+              "RelativeDocumentMoniker": "Xenon2D.TestApplication\\AuxWindowServer.cs",
+              "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\AuxWindowServer.cs",
+              "RelativeToolTip": "Xenon2D.TestApplication\\AuxWindowServer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T21:15:19.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "AuxWindowManager.cs",
+              "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Windowing\\AuxWindowManager.cs",
+              "RelativeDocumentMoniker": "Xenon2D\\Windowing\\AuxWindowManager.cs",
+              "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Windowing\\AuxWindowManager.cs",
+              "RelativeToolTip": "Xenon2D\\Windowing\\AuxWindowManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T21:03:16.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuxWindow.cs",
+              "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Windowing\\AuxWindow.cs",
+              "RelativeDocumentMoniker": "Xenon2D\\Windowing\\AuxWindow.cs",
+              "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Windowing\\AuxWindow.cs",
+              "RelativeToolTip": "Xenon2D\\Windowing\\AuxWindow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T21:05:08.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "ServerManager.cs",
               "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Engine\\Server\\ServerManager.cs",
               "RelativeDocumentMoniker": "Xenon2D\\Engine\\Server\\ServerManager.cs",
@@ -97,51 +208,37 @@
               "RelativeToolTip": "Xenon2D\\Engine\\Server\\ServerManager.cs",
               "ViewState": "AgIAACgAAAAAAAAAAAAQwB4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T20:57:45.721Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T20:57:45.721Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EngineInstance.cs",
-              "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Engine\\EngineInstance.cs",
-              "RelativeDocumentMoniker": "Xenon2D\\Engine\\EngineInstance.cs",
-              "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Engine\\EngineInstance.cs",
-              "RelativeToolTip": "Xenon2D\\Engine\\EngineInstance.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T20:52:37.083Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Xenon2D.TestApplication",
+              "DocumentIndex": 1,
+              "Title": "Xenon2D.TestApplication.csproj",
               "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj",
               "RelativeDocumentMoniker": "Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj",
               "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj",
               "RelativeToolTip": "Xenon2D.TestApplication\\Xenon2D.TestApplication.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-16T21:21:07.521Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
               "Title": "RenderingServer.cs",
               "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Servers\\RenderingServer.cs",
               "RelativeDocumentMoniker": "Xenon2D\\Servers\\RenderingServer.cs",
               "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Servers\\RenderingServer.cs",
               "RelativeToolTip": "Xenon2D\\Servers\\RenderingServer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T21:22:59.586Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "BackendServer.cs",
               "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Engine\\Server\\BackendServer.cs",
               "RelativeDocumentMoniker": "Xenon2D\\Engine\\Server\\BackendServer.cs",
@@ -149,13 +246,12 @@
               "RelativeToolTip": "Xenon2D\\Engine\\Server\\BackendServer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T20:52:55.245Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T20:52:55.245Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Xenon2D",
+              "DocumentIndex": 12,
+              "Title": "Xenon2D.csproj",
               "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Xenon2D.csproj",
               "RelativeDocumentMoniker": "Xenon2D\\Xenon2D.csproj",
               "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D\\Xenon2D.csproj",
@@ -163,19 +259,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-16T20:52:20.536Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\Program.cs",
-              "RelativeDocumentMoniker": "Xenon2D.TestApplication\\Program.cs",
-              "ToolTip": "C:\\Users\\xmcwht\\source\\repos\\Xenon2D\\Xenon2D.TestApplication\\Program.cs",
-              "RelativeToolTip": "Xenon2D.TestApplication\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T20:52:02.391Z",
               "EditorCaption": ""
             }
           ]
